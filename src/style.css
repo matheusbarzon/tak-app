@@ -179,6 +179,16 @@ button:disabled { opacity: 0.4; cursor: default; }
 .nav button { flex: 0 0 48px; }
 .nav .ply { flex: 1; text-align: center; color: var(--muted); font-size: 0.9rem; }
 .explain { line-height: 1.6; }
+.review-pane {
+  position: sticky; top: 0; z-index: 2;
+  background: var(--bg);
+  padding-top: env(safe-area-inset-top);
+  border-bottom: 1px solid var(--line);
+}
+.review-pane .board-wrap { margin: 0; }
+.review-pane .board { margin: 0 auto; width: min(100%, 45svh); }
+.review-pane .side-view svg { max-height: 110px; }
+.review-pane .explain { margin: 8px 0; padding: 10px 12px; font-size: 0.9rem; line-height: 1.45; }
 .best-text { color: var(--c-best); }
 
 .badge { display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 1px 8px; border-radius: 99px; color: #1d1a16; }

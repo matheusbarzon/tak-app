@@ -321,13 +321,15 @@ async function reviewScreen(id: string) {
     </div>
     <h2>Vantagem ao longo da partida <small class="muted">(acima de 0 = você melhor; 1 = uma peça)</small></h2>
     <div id="chart"></div>
-    <div id="board"></div>
-    <div class="nav">
-      <button data-nav="first">«</button><button data-nav="prev">‹</button>
-      <span class="ply"></span>
-      <button data-nav="next">›</button><button data-nav="last">»</button>
+    <div class="review-pane">
+      <div id="board"></div>
+      <div class="nav">
+        <button data-nav="first">«</button><button data-nav="prev">‹</button>
+        <span class="ply"></span>
+        <button data-nav="next">›</button><button data-nav="last">»</button>
+      </div>
+      <div class="explain card"></div>
     </div>
-    <div class="explain card"></div>
     <h2>Seus lances</h2>
     <div class="reviews"></div>`;
 
